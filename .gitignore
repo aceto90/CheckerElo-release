@@ -1,0 +1,4 @@
+# Gli eseguibili sono allegati alle Release di GitHub, non al repository
+*
+!.gitignore
+!README.md
