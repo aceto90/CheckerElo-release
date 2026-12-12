@@ -92,7 +92,7 @@ Il pulsante **"!"** in alto apre l'elenco completo delle anomalie, raggruppate p
 
 **Avvisi (giallo)**
 
-- **Tessera non valida per lo Standard**: una tessera TO o TR in un torneo a cadenza Standard.
+- **Tessera non valida per lo Standard**: una tessera ordinaria (TO) o ridotta (TR) in un torneo a cadenza Standard.
 - **Cittadinanza straniera** in un torneo CIG.
 - **Elo non corrispondente**: l'Elo del file è diverso da quello ufficiale. CheckerElo ti mostra quello corretto.
 - **Elo della cadenza sbagliata**: in un Rapid o in un Blitz è stato usato l'Elo Standard o l'Elo Italia, ma il giocatore ha l'Elo FIDE di quella cadenza.
